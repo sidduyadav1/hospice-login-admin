@@ -1,0 +1,16 @@
+<svg width="280" height="60" viewBox="0 0 280 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Main border with rounded corners -->
+  <rect x="2" y="2" width="276" height="56" rx="6" stroke="#20B2AA" stroke-width="2" fill="none"/>
+  
+  <!-- Left section border (teal) -->
+  <rect x="2" y="2" width="200" height="56" rx="6" fill="#20B2AA"/>
+  
+  <!-- Right section border (gray) -->
+  <rect x="202" y="2" width="76" height="56" rx="6" fill="#808080"/>
+  
+  <!-- Text: hospiceconnect (white on teal background) -->
+  <text x="15" y="38" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="white">hospiceconnect</text>
+  
+  <!-- Text: dfw (white on gray background) -->
+  <text x="215" y="38" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="white">dfw</text>
+</svg>

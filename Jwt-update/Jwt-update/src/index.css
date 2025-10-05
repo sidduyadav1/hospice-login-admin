@@ -1,0 +1,158 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Healthcare-themed design system for HospiceConnect */
+
+@layer base {
+  :root {
+    /* Healthcare color palette - soft, calming, professional */
+    --background: 210 25% 98%;
+    --foreground: 215 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    /* Primary: Soft medical blue */
+    --primary: 210 85% 45%;
+    --primary-foreground: 0 0% 98%;
+    --primary-hover: 210 85% 40%;
+
+    /* Secondary: Gentle teal for healthcare */
+    --secondary: 175 50% 85%;
+    --secondary-foreground: 175 50% 25%;
+
+    /* Muted: Soft gray-blue */
+    --muted: 210 20% 95%;
+    --muted-foreground: 215 20% 45%;
+
+    /* Accent: Warm healthcare green */
+    --accent: 145 40% 75%;
+    --accent-foreground: 145 40% 25%;
+
+    /* Success: Medical green */
+    --success: 145 60% 45%;
+    --success-foreground: 0 0% 98%;
+
+    /* Warning: Soft amber */
+    --warning: 35 85% 60%;
+    --warning-foreground: 35 85% 15%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 210 25% 88%;
+    --input: 210 25% 92%;
+    --ring: 210 85% 45%;
+
+    --radius: 0.75rem;
+
+    /* Healthcare gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(175 60% 50%));
+    --gradient-soft: linear-gradient(180deg, hsl(var(--background)), hsl(210 30% 96%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(210 20% 98%));
+
+    /* Healthcare shadows */
+    --shadow-soft: 0 2px 10px -2px hsl(var(--primary) / 0.1);
+    --shadow-card: 0 4px 20px -4px hsl(var(--primary) / 0.15);
+    --shadow-focus: 0 0 0 3px hsl(var(--primary) / 0.2);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 215 25% 8%;
+    --foreground: 210 25% 95%;
+
+    --card: 215 25% 10%;
+    --card-foreground: 210 25% 95%;
+
+    --popover: 215 25% 10%;
+    --popover-foreground: 210 25% 95%;
+
+    --primary: 210 85% 55%;
+    --primary-foreground: 215 25% 8%;
+    --primary-hover: 210 85% 50%;
+
+    --secondary: 215 20% 15%;
+    --secondary-foreground: 210 25% 85%;
+
+    --muted: 215 20% 12%;
+    --muted-foreground: 215 15% 65%;
+
+    --accent: 145 40% 60%;
+    --accent-foreground: 215 25% 8%;
+
+    --success: 145 60% 50%;
+    --success-foreground: 215 25% 8%;
+
+    --warning: 35 85% 65%;
+    --warning-foreground: 215 25% 8%;
+
+    --destructive: 0 75% 60%;
+    --destructive-foreground: 210 25% 95%;
+
+    --border: 215 20% 20%;
+    --input: 215 20% 15%;
+    --ring: 210 85% 55%;
+
+    /* Dark mode gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(175 60% 60%));
+    --gradient-soft: linear-gradient(180deg, hsl(var(--background)), hsl(215 20% 10%));
+    --gradient-card: linear-gradient(145deg, hsl(215 25% 12%), hsl(215 20% 8%));
+
+    /* Dark mode shadows */
+    --shadow-soft: 0 2px 10px -2px hsl(0 0% 0% / 0.3);
+    --shadow-card: 0 4px 20px -4px hsl(0 0% 0% / 0.4);
+    --shadow-focus: 0 0 0 3px hsl(var(--primary) / 0.3);
+
+    /* Sidebar dark mode */
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Healthcare-specific component styles */
+  .healthcare-card {
+    @apply bg-gradient-card border border-border rounded-2xl shadow-card;
+  }
+
+  .healthcare-input {
+    @apply transition-smooth focus:shadow-focus;
+  }
+
+  .healthcare-button {
+    @apply transition-bounce hover:scale-[1.02] active:scale-[0.98];
+  }
+}
